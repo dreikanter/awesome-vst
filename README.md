@@ -78,6 +78,7 @@ Feel free to suggest your favorite plugins, but please refrain from copying rand
 - [LiquidSonics Seventh Heaven](https://www.liquidsonics.com/software/seventh-heaven/) - Convolution reverb, Bricasti M7 emulation. Demos: [1](https://youtu.be/gzjxnSW_7nM?si=hTUNgzqMRVEl1exj).
 - [Valhalla Super Massive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/) - (Free) Massive reverbs, harmonic echoes, space sounds. Demos: [1](https://youtu.be/O0ItJOb_T34), [2](https://youtu.be/cdu6AH2VJWU).
 - [Valhalla VintageVerb](https://valhalladsp.com/shop/reverb/valhalla-vintage-verb/) - 22 classic digital reverbs and three color modes inspired by the most beloved reverb hardware from the 1970s and 1980s. Demos: [1](https://youtu.be/L0z7u4j3Jfg).
+- [SynapseKits Reverb](https://synapsekits.com/plugins/synapse-reverb) - (Free) Algorithmic stereo reverb with modulated tails, early reflections, 3-band decay, ducking, and freeze (VST3, AU, CLAP).
 
 ### Delays
 
@@ -95,6 +96,7 @@ Feel free to suggest your favorite plugins, but please refrain from copying rand
 ### Saturators
 
 - [SoundToys Decapitator](https://www.soundtoys.com/product/decapitator/) - Subtle to extreme hardware-modeled saturation. Demos: [1](https://youtu.be/N0B-4rz2HTs).
+- [SynapseKits Bleed](https://synapsekits.com/plugins/synapse-bleed) - (Free) Distortion and saturation for 808s, vocals, and drums with a Keep Lows control to keep sub-bass clean (VST3, AU, CLAP).
 
 ### Other effects
 
@@ -104,6 +106,8 @@ Feel free to suggest your favorite plugins, but please refrain from copying rand
 - [Arturia Filter MS-20](https://www.arturia.com/products/software-effects/filter-ms-20/overview) - A software emulation of the classic Korg MS-20 analog synthesizer filter. Demos: [1](https://youtu.be/-V9m3iPLGI0), [2](https://youtu.be/-gXgonwwjj0).
 - [Infiltrator](https://deviousmachines.com/product/infiltrator/) - Suite of effects processors, with 54 different modules to choose from, many of them boasting multiple sub-types. Demos: [1](https://youtu.be/EKNqcRs24dc).
 - [AudioThing Speakers](https://www.audiothing.net/effects/speakers/) - Microphone and speaker simulations. Demos: [1](https://youtu.be/-B-WS1xN0I0).
+- [SynapseKits Atmosphere](https://synapsekits.com/plugins/synapse-atmosphere) - (Free) Dynamic high-frequency exciter with Presence, Air, Smooth de-harshing, Mid/Side, and Delta monitoring (VST3, AU, CLAP).
+- [SynapseKits Tune](https://synapsekits.com/plugins/synapse-tune) - (Free) Real-time vocal pitch correction with key detection, formant shift, MIDI input, and low-latency mode (VST3, AU, CLAP).
 
 ## Mixing and Mastering
 
@@ -114,6 +118,8 @@ Feel free to suggest your favorite plugins, but please refrain from copying rand
 - [FabFilter Pro-Q 3](https://www.fabfilter.com/products/pro-q-3-equalizer-plug-in) - High quality parametric equalizer. Demos: [1](https://youtu.be/IDMrLQGd21w).
 - [Izotope Tonal Balance Control](https://www.izotope.com/en/products/tonal-balance-control-2.html) - Overcome your listening environment and make mixes that translate. Demos: [1](https://youtu.be/PhAPM2XQWGI).
 - [Eventide SplitEQ](https://www.eventideaudio.com/plug-ins/spliteq/)
+- [SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq) - (Free) 7-band parametric EQ with per-band Mid/Side, dynamic bands, band solo, and linear-phase mode (VST3, AU, CLAP).
+- [SynapseKits Stereo Imager](https://synapsekits.com/plugins/synapse-stereo-imager) - (Free) Stereo width and Mid/Side shaping tool with Mono Lows crossover and live vectorscope (VST3, AU, CLAP).
 
 ## Max for Live Devices
 
